@@ -27,3 +27,7 @@ build/
 *.swo   
 
 
+\esp32
+\LaserBasedPMSensor
+\mini_lidar_sim\data
+\mini_lidar_sim\results
